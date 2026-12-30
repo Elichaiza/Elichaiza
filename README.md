@@ -110,7 +110,7 @@ A university assignment that models the board, players, building, trading and de
 
 > Short-term project, 2026
 
-Worked in a team on a SaaS platform that lets a client manage a large business in one place: employees, suppliers, contracts and more.
+Worked in a team on a SaaS platform designed to let a client manage a large business in one place: employees, suppliers, contracts and more.
 
 - **Client needs:** learned what the client needed and turned it into clear requirements
 - **Product definition:** helped define the product, plan its features and decide how they should work
